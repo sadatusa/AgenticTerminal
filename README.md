@@ -153,5 +153,17 @@ i686-w64-mingw32-clang++.exe -std=c++17 -O2 -march=pentium -fno-exceptions -fno-
 │   └── clogo_Trans150_40.png
 ├── externalprogramintegration.md        # Full IPC command & API reference
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
+
+---
+
+## License & Commercial Use
+
+**Copyright © 2026 Sadat Hussain**
+
+- **Personal, Educational & Non-Commercial Use:** Free to use, study, and modify under the terms of the [LICENSE](LICENSE) file.
+- **Commercial Use Not Allowed:** Commercial use, resale, bundling in commercial products, or commercial organizational use is **prohibited** without prior written permission.
+- **Commercial Licensing Contact:** Sadat Hussain — `sadat007@yahoo.com`
+
