@@ -16,11 +16,11 @@ BEGIN
     BEGIN
         BLOCK "040904B0"
         BEGIN
-            VALUE "CompanyName",      "Free"
+            VALUE "CompanyName",      "Sadat Hussain"
             VALUE "FileDescription",  "This is Agentic Hyperterminal means Agent can access it with Human at the same time."
             VALUE "FileVersion",      "1.0 Beta"
             VALUE "InternalName",     "AgenticTerminal"
-            VALUE "LegalCopyright",   "Free"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Sadat Hussain (sadat007@yahoo.com) - Non-Commercial Use Only"
             VALUE "OriginalFilename", "agenticterminal.exe"
             VALUE "ProductName",      "Agentic Terminal"
             VALUE "ProductVersion",   "1.0 Beta"
