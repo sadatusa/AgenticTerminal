@@ -1,0 +1,15 @@
+# Build intermediates
+*.o
+*.obj
+*.res
+*.a
+*.def
+*.tmp
+*.log
+
+# Runtime user-generated config / capture files
+builds/exe/*.ini
+builds/exe/*.txt
+builds/exe/*.log
+__pycache__/
+*.pyc

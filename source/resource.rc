@@ -1,0 +1,34 @@
+#include <winver.h>
+
+1 ICON "Terminal_Ai.ico"
+101 RCDATA "clogo_Trans150_40.png"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+FILEFLAGS       0x0L
+FILEOS          VOS__WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "Free"
+            VALUE "FileDescription",  "This is Agentic Hyperterminal means Agent can access it with Human at the same time."
+            VALUE "FileVersion",      "1.0 Beta"
+            VALUE "InternalName",     "AgenticTerminal"
+            VALUE "LegalCopyright",   "Free"
+            VALUE "OriginalFilename", "agenticterminal.exe"
+            VALUE "ProductName",      "Agentic Terminal"
+            VALUE "ProductVersion",   "1.0 Beta"
+            VALUE "Comments",         "Type: M.S.Windows Application"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
