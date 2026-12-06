@@ -1,7 +1,11 @@
 # AgenticTerminal
 
 **AgenticTerminal** is a standalone, ultra-lightweight (~80 KB) 32-bit Win32 serial terminal built for **human developers and AI coding agents (such as Antigravity IDE) to collaborate on the same hardware device in parallel** — running natively from **Pentium 1 / Windows XP SP3** all the way to **Windows 11 (64-bit)**.
+## Support My Work
+If you find this project useful, consider buying me a coffee to support ongoing development:
 
+[![Buy Me a Coffee (Guest Checkout)](https://shields.io)](https://www.patreon.com/sadat007)
+[![One-Time Tip ($5)](https://shields.io)](https://www.patreon.com/sadat007/posts/support-my-work-176602896)
 ![AgenticTerminal Architecture](docs/architecture.png)
 
 ---
